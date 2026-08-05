@@ -36,10 +36,6 @@ This project includes:
 - Regional Sales Map
 - Interactive Slicers
 
-## 📸 Dashboard Preview
-
-![Dashboard](Images/Dashboard.png)
-
 ## 📂 Repository Structure
 
 ```text
@@ -47,7 +43,6 @@ Dashboard/
 SQL/
 Dataset/
 Documentation/
-Images/
 README.md
 ```
 
